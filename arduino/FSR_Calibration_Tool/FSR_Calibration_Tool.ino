@@ -6,7 +6,7 @@
  * 
  * HARDWARE SETUP:
  * Same as main project:
- * 3.3V → FSR → GPIO34 → 10kΩ resistor → GND
+ * 3V3 → FSR → D0 (A0 / GPIO1) → 10kΩ resistor → GND
  * 
  * INSTRUCTIONS:
  * 1. Upload this sketch to your ESP32
@@ -18,7 +18,7 @@
  */
 
 // FSR Configuration
-const int fsrPin = 34;  // GPIO34 (ADC1_CH6)
+const int fsrPin = A0;  // D0 / A0 (GPIO1, ADC1_CH0) on XIAO ESP32S3
 
 // Calibration variables
 int minValue = 4095;    // Minimum value observed (no pressure)

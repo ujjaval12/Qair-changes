@@ -1,6 +1,6 @@
 /*
- * QAir - ESP32 FSR Inhaler Monitor (BLE)
- * Hardware: 3.3V → FSR → GPIO34 → 10kΩ → GND
+ * QAir - ESP32-S3 FSR Inhaler Monitor (BLE)
+ * Hardware: 3V3 → FSR → D0 (A0 / GPIO1) → 10kΩ → GND
  */
 
 #include <BLEDevice.h>
@@ -9,7 +9,7 @@
 #include <BLE2902.h>
 
 // Configuration
-const int fsrPin = 36;
+const int fsrPin = A0; // D0 / A0 (GPIO1, ADC1) on Seeed Studio XIAO ESP32S3
 const int threshold = 500;
 const unsigned long debounceDelay = 3000;
 
